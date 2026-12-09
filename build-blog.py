@@ -16,7 +16,7 @@ header = re.search(r'  <header class="site-header">.*?</header>\n', home, re.S).
 footer = re.search(r'  <footer class="site-footer">.*?</footer>\n', home, re.S).group(0)
 
 def chrome(value):
-    value = re.sub(r'href="#(home|services|service-area|about|inquiry)"', r'href="/#\1"', value)
+    value = re.sub(r'href="#(home|services|service-area|about|gift-cards|inquiry)"', r'href="/#\1"', value)
     value = value.replace('href="#sample-menus"', 'href="/menus.html"')
     value = value.replace('src="public/', 'src="/public/')
     return value

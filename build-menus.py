@@ -15,7 +15,7 @@ footer = re.search(r'  <footer class="site-footer">.*?</footer>\n', SPRITE, re.S
 
 # On menus.html the nav must point back at index.html anchors.
 nav = header
-for frag in ("home", "services", "service-area", "about", "inquiry"):
+for frag in ("home", "services", "service-area", "about", "gift-cards", "inquiry"):
     nav = nav.replace(f'href="#{frag}"', f'href="index.html#{frag}"')
 nav = nav.replace('href="#sample-menus"', 'href="menus.html"')
 nav = nav.replace('<li><a href="menus.html">Sample Menus</a></li>',

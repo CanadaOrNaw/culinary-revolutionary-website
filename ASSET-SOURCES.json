@@ -1,57 +1,137 @@
 [
-  {
-    "file": "public/assets/logo.png",
-    "source_url": "https://static.wixstatic.com/media/9b835a_06dccdb45ec84528b1a37e500f459601~mv2.png",
-    "bytes": 1595823
-  },
-  {
-    "file": "public/assets/hero.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_99948c5e32d541c68fe3150e25b9aa5d~mv2.jpg/v1/fill/w_1024,h_606,al_c,q_85,enc_avif,quality_auto/ai-generated-IMAGE.jpg",
-    "bytes": 61018
-  },
-  {
-    "file": "public/assets/service-private-chef.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_9be585abaaeb4a4f81fff317d287fce1~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_9be585abaaeb4a4f81fff317d287fce1~mv2.jpg",
-    "bytes": 30760
-  },
-  {
-    "file": "public/assets/service-catering.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_ac9ef38e9f774ddcb56d990c14e2b8d5~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_ac9ef38e9f774ddcb56d990c14e2b8d5~mv2.jpg",
-    "bytes": 36075
-  },
-  {
-    "file": "public/assets/service-meal-prep.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_19f5beeb5e3241fe951158ae3d8b33c8~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_19f5beeb5e3241fe951158ae3d8b33c8~mv2.jpg",
-    "bytes": 41007
-  },
-  {
-    "file": "public/assets/service-classes.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_32c8c4ece814459e88c341843676cb3f~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_32c8c4ece814459e88c341843676cb3f~mv2.jpg",
-    "bytes": 39241
-  },
-  {
-    "file": "public/assets/service-consulting.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_f41ea246a4fc4b10b2615e0dccea66d9~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_f41ea246a4fc4b10b2615e0dccea66d9~mv2.jpg",
-    "bytes": 37787
-  },
-  {
-    "file": "public/assets/about-chef-1.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_1cd2a7a559c643768548ef2a823b6de9~mv2.jpeg/v1/fill/w_563,h_423,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0278.jpeg",
-    "bytes": 53718
-  },
-  {
-    "file": "public/assets/about-chef-2.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_7bb2c78987e84ce7874f4e1e0d471f6f~mv2.jpg/v1/fill/w_563,h_419,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0748.jpg",
-    "bytes": 61907
-  },
-  {
-    "file": "public/assets/about-chef-3.jpg",
-    "source_url": "https://static.wixstatic.com/media/9b835a_76991629c04c48de8419a6a1b4a85267~mv2.jpeg/v1/fill/w_563,h_423,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_6897.jpeg",
-    "bytes": 46291
-  },
-  {
-    "file": "public/assets/source-home-full.png",
-    "source_url": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-5188a77a-d965-4b1d-9a62-17a53e08b433.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1785106079&Signature=X9B%2BaiGkKMXzn8ASRyGsWes9F1HqAvGOMtnRuAIHORFwdGc77iIMkgX7Jeq9Vi8r5RcoxzuB5eKCLroXmIX6udcqiclm4DS59NZS%2FyfctmdLae8JufhO6k4p%2F9K%2F4pW%2FulNCSwPCnEol2vHMgbnSl4aG5BWw2%2FFyXPuzwVaQYs0fQI0p0gVuv12K3rpR3xk%2BLCEDZCzMqFXUA3z3TzpNVsYqLA3JLYpFfusTqSvjmGlsoo%2B2Y9k4FtG1ac3QBD8wZGRE69IvXaitJzLmY2JJOzC6IUyHh21PgU1Hm%2FP98Qx2X%2FWUNPlmp22FtI3tFiBAaWPpNFmQD2NWiz7%2F0OXszw%3D%3D",
-    "bytes": 400314
-  }
+ {
+  "file": "public/assets/logo.png",
+  "source_url": "https://static.wixstatic.com/media/9b835a_06dccdb45ec84528b1a37e500f459601~mv2.png",
+  "bytes": 1595823
+ },
+ {
+  "file": "public/assets/hero.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_99948c5e32d541c68fe3150e25b9aa5d~mv2.jpg/v1/fill/w_1024,h_606,al_c,q_85,enc_avif,quality_auto/ai-generated-IMAGE.jpg",
+  "bytes": 61018
+ },
+ {
+  "file": "public/assets/service-private-chef.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_9be585abaaeb4a4f81fff317d287fce1~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_9be585abaaeb4a4f81fff317d287fce1~mv2.jpg",
+  "bytes": 30760
+ },
+ {
+  "file": "public/assets/service-catering.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_ac9ef38e9f774ddcb56d990c14e2b8d5~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_ac9ef38e9f774ddcb56d990c14e2b8d5~mv2.jpg",
+  "bytes": 36075
+ },
+ {
+  "file": "public/assets/service-meal-prep.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_19f5beeb5e3241fe951158ae3d8b33c8~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_19f5beeb5e3241fe951158ae3d8b33c8~mv2.jpg",
+  "bytes": 41007
+ },
+ {
+  "file": "public/assets/service-classes.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_32c8c4ece814459e88c341843676cb3f~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_32c8c4ece814459e88c341843676cb3f~mv2.jpg",
+  "bytes": 39241
+ },
+ {
+  "file": "public/assets/service-consulting.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_f41ea246a4fc4b10b2615e0dccea66d9~mv2.jpg/v1/fill/w_465,h_311,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/9b835a_f41ea246a4fc4b10b2615e0dccea66d9~mv2.jpg",
+  "bytes": 37787
+ },
+ {
+  "file": "public/assets/about-chef-1.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_1cd2a7a559c643768548ef2a823b6de9~mv2.jpeg/v1/fill/w_563,h_423,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0278.jpeg",
+  "bytes": 53718
+ },
+ {
+  "file": "public/assets/about-chef-2.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_7bb2c78987e84ce7874f4e1e0d471f6f~mv2.jpg/v1/fill/w_563,h_419,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0748.jpg",
+  "bytes": 61907
+ },
+ {
+  "file": "public/assets/about-chef-3.jpg",
+  "source_url": "https://static.wixstatic.com/media/9b835a_76991629c04c48de8419a6a1b4a85267~mv2.jpeg/v1/fill/w_563,h_423,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_6897.jpeg",
+  "bytes": 46291
+ },
+ {
+  "file": "public/assets/source-home-full.png",
+  "source_url": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-5188a77a-d965-4b1d-9a62-17a53e08b433.png?GoogleAccessId=scrape-bucket-accessor%40firecrawl.iam.gserviceaccount.com&Expires=1785106079&Signature=X9B%2BaiGkKMXzn8ASRyGsWes9F1HqAvGOMtnRuAIHORFwdGc77iIMkgX7Jeq9Vi8r5RcoxzuB5eKCLroXmIX6udcqiclm4DS59NZS%2FyfctmdLae8JufhO6k4p%2F9K%2F4pW%2FulNCSwPCnEol2vHMgbnSl4aG5BWw2%2FFyXPuzwVaQYs0fQI0p0gVuv12K3rpR3xk%2BLCEDZCzMqFXUA3z3TzpNVsYqLA3JLYpFfusTqSvjmGlsoo%2B2Y9k4FtG1ac3QBD8wZGRE69IvXaitJzLmY2JJOzC6IUyHh21PgU1Hm%2FP98Qx2X%2FWUNPlmp22FtI3tFiBAaWPpNFmQD2NWiz7%2F0OXszw%3D%3D",
+  "bytes": 400314
+ },
+ {
+  "file": "public/assets/blog-menu-planning.jpg",
+  "source_url": "https://images.pexels.com/photos/30469688/pexels-photo-30469688.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "source_page": "https://www.pexels.com/photo/30469688/",
+  "license": "Pexels License (free to use)",
+  "creator": "Szymon Shields",
+  "title": "Elegant Fine Dining Plated Gourmet Dishes",
+  "bytes": 71463,
+  "query": "pexels direct pick"
+ },
+ {
+  "file": "public/assets/blog-holiday-dinner.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/02014_Adventkirmes_Sanok.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source_page": "https://commons.wikimedia.org/wiki/File:02014_Adventkirmes_Sanok.JPG",
+  "license": "CC BY-SA 4.0",
+  "creator": "Silar",
+  "title": "File:02014 Adventkirmes Sanok.JPG",
+  "bytes": 80992,
+  "query": "christmas dinner table setting candles"
+ },
+ {
+  "file": "public/assets/blog-key-west.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source_page": "https://commons.wikimedia.org/wiki/File:01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg",
+  "license": "CC BY 3.0",
+  "creator": "Marek \u015alusarczyk (Tupungato) Photo portfolio",
+  "title": "File:01 Food in Gran Canaria - fish and seafood mixed grill plate.jpg",
+  "bytes": 130262,
+  "query": "grilled shrimp seafood plate"
+ },
+ {
+  "file": "public/assets/blog-brunch.jpg",
+  "source_url": "https://images.pexels.com/photos/27094600/pexels-photo-27094600.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "source_page": "https://www.pexels.com/photo/27094600/",
+  "license": "Pexels License (free to use)",
+  "creator": "Joan Germaine",
+  "title": "Top View of Breakfast Served on the Table",
+  "bytes": 97175,
+  "query": "pexels direct pick"
+ },
+ {
+  "file": "public/assets/blog-tapas.jpg",
+  "source_url": "https://images.pexels.com/photos/14009280/pexels-photo-14009280.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "source_page": "https://www.pexels.com/photo/14009280/",
+  "license": "Pexels License (free to use)",
+  "creator": "Bas Linders",
+  "title": "Food on Table (assorted Spanish tapas)",
+  "bytes": 112944,
+  "query": "pexels direct pick"
+ },
+ {
+  "file": "public/assets/blog-wild-game.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Hirschkalbbraten_Presseck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Hirschkalbbraten_Presseck.jpg",
+  "license": "CC BY-SA 4.0",
+  "creator": "Benreis",
+  "title": "File:Hirschkalbbraten Presseck.jpg",
+  "bytes": 105484,
+  "query": "roast venison dish"
+ },
+ {
+  "file": "public/assets/blog-meal-prep-plan.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Meal_prep_food_container_%2843991880552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Meal_prep_food_container_(43991880552).jpg",
+  "license": "CC BY 2.0",
+  "creator": "Ella Olsson from Stockholm, Sweden",
+  "title": "File:Meal prep food container (43991880552).jpg",
+  "bytes": 95008,
+  "query": "meal prep containers food"
+ },
+ {
+  "file": "public/assets/blog-chef-plating.jpg",
+  "source_url": "https://images.pexels.com/photos/36430087/pexels-photo-36430087.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "source_page": "https://www.pexels.com/photo/36430087/",
+  "license": "Pexels License (free to use)",
+  "creator": "Willians Huerta",
+  "title": "Chef plating dish in professional kitchen",
+  "bytes": 82983,
+  "query": "pexels direct pick"
+ }
 ]
