@@ -133,5 +133,15 @@
   "title": "Chef plating dish in professional kitchen",
   "bytes": 82983,
   "query": "pexels direct pick"
+ },
+ {
+  "file": "public/assets/blog-tour-of-spain.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Paella_de_fruit_de_mer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Paella_de_fruit_de_mer.jpg",
+  "license": "CC0",
+  "creator": "Wilfredo Rodríguez (Wilfredor)",
+  "title": "File:Paella de fruit de mer.jpg",
+  "bytes": 125086,
+  "query": "paella"
  }
 ]
