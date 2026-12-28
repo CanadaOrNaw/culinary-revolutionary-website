@@ -79,7 +79,7 @@
   "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "source_page": "https://commons.wikimedia.org/wiki/File:01_Food_in_Gran_Canaria_-_fish_and_seafood_mixed_grill_plate.jpg",
   "license": "CC BY 3.0",
-  "creator": "Marek \u015alusarczyk (Tupungato) Photo portfolio",
+  "creator": "Marek Ślusarczyk (Tupungato) Photo portfolio",
   "title": "File:01 Food in Gran Canaria - fish and seafood mixed grill plate.jpg",
   "bytes": 130262,
   "query": "grilled shrimp seafood plate"
@@ -143,5 +143,15 @@
   "title": "File:Paella de fruit de mer.jpg",
   "bytes": 125086,
   "query": "paella"
+ },
+ {
+  "file": "public/assets/blog-gift-card.jpg",
+  "source_url": "https://images.pexels.com/photos/31496295/pexels-photo-31496295.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "source_page": "https://www.pexels.com/photo/elegant-gift-box-with-green-and-gold-ribbons-31496295/",
+  "license": "Pexels License (free to use)",
+  "creator": "Grzegorz Lewandowski",
+  "title": "Elegant Gift Box with Green and Gold Ribbons",
+  "bytes": 52171,
+  "query": "wrapped gift box ribbon"
  }
 ]
